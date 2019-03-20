@@ -1,1 +1,1 @@
-Welcome to the 2CMS wiki!gfhghgjhj
+Welcome to the 2CMS wiki!
