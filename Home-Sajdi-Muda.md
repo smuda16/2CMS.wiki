@@ -8,8 +8,9 @@
         2CMS, which stands for Construction Company Management System.
 3.	The team leader is chosen to be Sajdi Muda.
 4.	Decided on how work will be divided among the members of the group.
-5.      Created the repository and learned GitHub and started to follow each other on GitHub as well as creating the 
-        personal logs.
+5.	Created the repository and learned GitHub and started to follow each other on GitHub as well as creating the personal logs.
+
+
 
 
 
