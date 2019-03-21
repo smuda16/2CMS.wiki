@@ -1,3 +1,5 @@
+# Week 2
+
 1.	Decided to have as a mean of communication a group in WhatsApp, where all the members are part of it and to 
         exchange messages regarding the project.
 2.	Discussed about the project idea. Harilla gave the opinion of a management system of a construction company, as it 
