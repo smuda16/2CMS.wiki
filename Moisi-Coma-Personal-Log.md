@@ -1,1 +1,1 @@
-Sdua te jem pjese e ktij grupi inferior.
+Sdua te jem pjese e ktij grupi.
