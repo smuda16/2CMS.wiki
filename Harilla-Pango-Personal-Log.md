@@ -1,3 +1,4 @@
+# 13/03/2019
 * After joining the WhatsApp group for the class project, I created my GitHub account and accepted the invitation from the team leader. 
 * I followed my team members on GitHub. 
 * I was assigned the role of the client representative from our leader since my family owns a real-life construction company. 
