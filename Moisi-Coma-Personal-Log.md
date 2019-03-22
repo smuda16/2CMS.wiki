@@ -1,1 +1,1 @@
-fs
+Sdua te jem pjese e ktij grupi inferior.
