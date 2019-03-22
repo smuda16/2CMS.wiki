@@ -1,5 +1,4 @@
 #13/03/2019
-
 * I agreed to use WhatsApp as communication tool with my group partners.
 
 * I created my Github account and leaned how to use.
