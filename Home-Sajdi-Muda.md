@@ -1,4 +1,10 @@
-# 13/03/2019
+# Week 3
+
+1. Discussed about how each user's functionalities will work. After a discussion with Harilla's father, the client, we resulted in some drafts on how the program for different users will be implemented. Harilla was the one, who did the drawings that will be very helpful for us.
+2. During the weekend, our task was to do some research on the frameworks we will use for the implementation of the software. Eraldo, Harilla, Mario, Marti, Xhefri and I were present in the meeting, where each of us brought his ideas on the frameworks. Symfony and Laravel are the two back-end frameworks, we are thinking to work with. React.js was proposed by me and Harilla for front-end, but still we are on discussion. Eraldo proposed to go with Vaadin and Spring. Dreamweaver by Adobe is also in our list for the design part.
+
+
+# Week 2
 
 1.	Decided to have as a mean of communication a group in WhatsApp, where all the members are part of it and to 
         exchange messages regarding the project.
@@ -9,6 +15,8 @@
 3.	The team leader is chosen to be Sajdi Muda.
 4.	Decided on how work will be divided among the members of the group.
 5.	Created the repository and learned GitHub and started to follow each other on GitHub as well as creating the personal logs.
+
+# Week 1
 
 
 
