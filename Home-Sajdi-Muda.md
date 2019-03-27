@@ -2,6 +2,7 @@
 
 1. Discussed about how each user's functionalities will work. After a discussion with Harilla's father, the client, we resulted in some drafts on how the program for different users will be implemented. Harilla was the one, who did the drawings that will be very helpful for us.
 2. During the weekend, our task was to do some research on the frameworks we will use for the implementation of the software. Eraldo, Harilla, Mario, Marti, Xhefri and I were present in the meeting, where each of us brought his ideas on the frameworks. Symfony and Laravel are the two back-end frameworks, we are thinking to work with. React.js was proposed by me and Harilla for front-end, but still we are on discussion. Eraldo proposed to go with Vaadin and Spring. Dreamweaver by Adobe is also in our list for the design part.
+3. The group met with Harilla's father for further information.
 
 
 # Week 2
