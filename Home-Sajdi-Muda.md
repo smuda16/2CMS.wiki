@@ -2,7 +2,7 @@
 
 1. Discussed about how each user's functionalities will work. After a discussion with Harilla's father, the client, we 
    resulted in some drafts on how the program for different users will be implemented. Harilla was the one, who did the 
-   drawings that will be very helpful for us.
+   drawings that will be very helpful for us. Xhefri also helped.
 2. During the weekend, our task was to do some research on the frameworks we will use for the implementation of the 
    software. Eraldo, Harilla, Mario, Marti, Xhefri and I were present in the meeting, where each of us brought his ideas 
    on the frameworks. Symfony and Laravel are the two back-end frameworks, we are thinking to work with, which all of us 
