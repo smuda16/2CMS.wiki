@@ -1,3 +1,9 @@
+# 27/03/2019
+1. Did some research regarding to the frameworks and suggested to my team-mates to use Symfony.
+2. Attended the meeting with my team and discussed about the functionality of the project.
+3. I agreed with other members to use Dreamweaver as our IDE in the development of our software.
+4. Attended the meeting with Harrilla's father and other members.
+
 # 13/03/2019
 1. Discussed with the team members about the project and represented to them my idea.
 2. Decided to create a group in Whatsapp in order to keep in touch with the team members.
