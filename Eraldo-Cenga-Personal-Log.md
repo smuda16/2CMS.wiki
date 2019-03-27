@@ -8,8 +8,6 @@
 
 4. I agreed with other members to use Dreamweaver for the design part.
 
-5. 
-
 
 # 13.03.2019
 
