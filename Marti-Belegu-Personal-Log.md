@@ -1,5 +1,5 @@
 # Week 3
-* I agreed with the team member to use Dreamweaver as our IDE in the development of our software.
+* I agreed with the team member to use Dreamweaver for the front-end development of our software.
 * I researched some frameworks to use in the development phase, and I recommended Laravel and React.
 * I attended the meeting done on Sunday 24/03/2019 and gave my opinions on how the software should work.
 * In the meeting I agreed with Harilla's suggestions and ideas about the project.
