@@ -1,3 +1,25 @@
+# Week 4
+
+1. Worked on Sketches: I did the drawings of the sketches on how the program will look in a white paper and uploaded in GitHub
+2. Worked on Requirements Specification, First Draft of the project documentation: We divided the parts of the document among us  - I worked on Executive Summary, Product Context, User characteristics.
+          - Xhefri worked on assumptions, constraints and dependencies
+          - Functional Requirements were completed by me, with the help of other members' ideas
+          - User Interface Requirements were assigned to Harilla, to be completed
+          - Marti worked on Usability
+          - Moisi dealt with Performance
+          - Mario was assigned to finish Manageability 
+          - Eraldo did system interface and integration 
+          - I completed the remaining parts: Security, Data Management, Standards Compliance, Portability, Domain 
+            Requirements and User Scenarios
+3. Organized 2 meetings during this week, I directed the meetings
+4. Extended the understanding on how each user of the program will interact with the system, considering their responsibilities in the company
+5. Made some changes on user types and User interfaces
+6. Decided to begin with front implementation of pages - Marti & Xhefri are responisble
+7. Considered each member's ideas, especially on accountant's actions in the system
+8. Discussed about including a Operations Manager, which will be further discussed with professor - Moisi gave the idea
+
+
+
 # Week 3
 
 1. Discussed about how each user's functionalities will work. After a discussion with Harilla's father, the client, we 
