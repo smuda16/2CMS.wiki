@@ -1,3 +1,10 @@
+# Week 4
+* I attended the two meetings we had this week. 
+* I recommended how the user checks in and out on the job and how this system should work. 
+* I worked on the required documentation. My part was Usability of the software. 
+* I also wrote three use cases because the team leader assigned it to me. 
+* I gave some opinions in our Whatsapp group about the balance sheet and the accounting part. 
+
 # Week 3
 * I agreed with the team member to use Dreamweaver for the front-end development of our software.
 * I researched some frameworks to use in the development phase, and I recommended Laravel and React.
