@@ -1,11 +1,18 @@
-# 27/03/2019
+# Week 4
+1. I assisted Sajdi on drawing the sketches.
+2. Worked on Requirements Specification, First Draft of the project documentation: I worked on assumptions, constraints and dependencies.
+3. I was present in both meetings organized and discussed with team members about the project.
+4. Together with Marti, we decided to work on the Front implementation of the pages.
+5. Extended the understanding on how each user of the program will interact with the system.
+
+# Week 3
 1. Did some research regarding to the frameworks and suggested to my team-mates to use Symfony.
 2. Attended the meeting with my team and discussed about the functionality of the project.
 3. I agreed with other members to use Dreamweaver.
 4. Attended the meeting with Harrilla's father and other members where he presented us a detailed view from his perspective.
 5. Assisted my team in the project design by drawing some sketches.
 
-# 13/03/2019
+# Week 2
 1. Discussed with the team members about the project and represented to them my idea.
 2. Decided to create a group in Whatsapp in order to keep in touch with the team members.
 3. Created the Github account and learned how to use it.
