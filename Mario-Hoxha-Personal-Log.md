@@ -1,3 +1,10 @@
+Week 4
+* I attended the two meetings we had this week.
+* I explained what which user should do to login in successfully and what to do to solve the problem if there is something wrong while loging in.
+* I worked on the required documentation. My part was manageability.
+* I gave some suggestions about how to software should work and the steps we need to take in advance.
+* I downloaded and installed PhpStorm and Dreamweaver so i can start working on my tasks
+
 Week3
 * I recommended to use Dreamweaver as our IDE in the development of our software.
 * I discussed with my team members and recommended to use Symphony or Laravel as framework.
