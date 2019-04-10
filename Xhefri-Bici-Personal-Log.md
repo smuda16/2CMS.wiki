@@ -1,3 +1,9 @@
+# Week 5
+1. Together with the other members we discussed about the design of the web.
+2. Unanimously decided to add another user to the program, the Operations Manager.
+3. I did some research regarding to the design of the project.
+4. I started to work with the tasks assigned by the team leader.
+
 # Week 4
 1. I assisted Sajdi on drawing the sketches.
 2. Worked on Requirements Specification, First Draft of the project documentation: I worked on assumptions, constraints and dependencies.
