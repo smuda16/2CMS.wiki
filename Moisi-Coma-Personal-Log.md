@@ -11,7 +11,8 @@ week 5
  3. I proposed the inclusion of a new feature to our program dealing with Project Management. This feature would 
     allow a manager to divide a project into multiple quantified tasks which are to be completed by the respective 
     supervisors, engineers etc. If implemented, this feature would add a much-needed component to our construction 
-    management software, however, it is still in discussion as it introduces more complexities and uncertainties.
+    management software, however, it is still in discussion as it introduces more complexities and uncertainties 
+    to our workload.
 
  4. Took part in this week's group meeting and contributed my ideas to the discussion, some of which are listed 
     above. 
