@@ -1,3 +1,13 @@
+# Week 5
+
+1. As a team, discussed on the design of the web app.
+2. As a team, added another possible user of the system, Operation Manager and decided on his UI.
+3. I directed the meeting.
+4. I started to watch tutorials on React.js and Symfony.
+5. All members gave ideas especially on how the first page would look like, so other pages will be depending on the looking of this page.
+
+
+
 # Week 4
 
 1. Worked on Sketches: I did the drawings of the sketches on how the program will look in a white paper and uploaded in GitHub
