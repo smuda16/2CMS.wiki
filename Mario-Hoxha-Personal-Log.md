@@ -1,7 +1,9 @@
 #Week 5
-* I attended the weekly meeting.
-* We all discussed on the design of the web app and added another possible user of the system.
+* I attended the meeting this week.
+* We all discussed on the design of the web app.
+* We decided to add another possible user of the system.
 * I gave ideas on how the first page would look like.
+
 
 # Week 4
 * I attended the two meetings we had this week.
