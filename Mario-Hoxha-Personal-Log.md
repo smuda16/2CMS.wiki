@@ -1,3 +1,8 @@
+#Week 5
+* I attended the weekly meeting.
+* We all discussed on the design of the web app and added another possible user of the system.
+* I gave ideas on how the first page would look like.
+
 # Week 4
 * I attended the two meetings we had this week.
 * I explained what which user should do to login successfully and what to do to solve the problem if there is something wrong while loging in.
