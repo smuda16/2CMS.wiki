@@ -5,7 +5,7 @@ week 5
 
  2. I suggested the addition of another user/actor, part of the company's higher management, who shall deal with 
     the assignment of critical roles within the software for other high-level employees. Other members of the team 
-    proposed position of the Manager of Operations as a suitable user to fill this task. (e.g each time a 
+    proposed the position of Manager of Operations as a suitable user to fill this task. (e.g each time a 
     supervisor is assigned to a new project, the assignment task is a responsibility of the Operations Manager)
 
  3. I proposed the inclusion of a new feature to our program dealing with Project Management. This feature would 
