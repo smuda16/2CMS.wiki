@@ -1,3 +1,21 @@
+week 5
+ 
+ 1. I pointed out concrete ideas and example templates (made with Bootstrap) that will serve as design guides for 
+    our software's front end.
+
+ 2. I suggested the addition of another user/actor, part of the company's higher management, who shall deal with 
+    the assignment of critical roles within the software for other high-level employees. Other members of the team 
+    proposed position of the Manager of Operations as a suitable user to fill this task. (e.g each time a 
+    supervisor is assigned to a new project, the assignment task is a responsibility of the Operations Manager)
+
+ 3. I proposed the inclusion of a new feature to our program dealing with Project Management. This feature would 
+    allow a manager to divide a project into multiple quantified tasks which are to be completed by the respective 
+    supervisors, engineers etc. If implemented, this feature would add a much-needed component to our construction 
+    management software, however, it is still in discussion as it introduces more complexities and uncertainties.
+
+ 4. Took part in this week's group meeting and contributed my ideas to the discussion, some of which are listed 
+    above. 
+
 week 4
 
  1. Completed a section of the required documentation related to Software Performance.
