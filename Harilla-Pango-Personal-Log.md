@@ -1,3 +1,8 @@
+# Week 5
+* I attended the weekly meeting of the group.
+* I gave a few ideas on the implementation of the css and front-end of our web app.
+* Since I mostly represent the economic and financial aspect of this project, I suggested a different approach on several users regarding the interface.
+* I completed the task that I was assigned by the team leader.
 # Week 4
 * Due to some circumstances, I was not able to attend the weekly meeting of our group. 
 * I contacted my friends through WhatsApp so that we could discuss on more ideas. 
