@@ -1,3 +1,14 @@
+# 10.03.2019
+
+-I have been present in the meeting.
+
+-I suggested the team leader about the balance sheet, how we can implement it in our project .
+
+-Also i gave my opinions about the first page , how it will looks like.
+
+-Also i respected the decesion of other team members , to add another user , that will be operetion menager .
+
+
 # 04.03.2019
 
 -In both meetings that we organized this week , i was present and we talked about the documentation .
