@@ -1,3 +1,8 @@
+# Week 5
+* I gave an idea on how the first page of the WebApp should look and the other pages. 
+* I attended this weeks meeting. 
+* I started to watch videos about bootstrap and I started learning it. 
+
 # Week 4
 * I attended the two meetings we had this week. 
 * I recommended how the user checks in and out on the job and how this system should work. 
