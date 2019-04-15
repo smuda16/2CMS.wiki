@@ -1,3 +1,7 @@
+# Week 6
+* We didn't arrange a team meeting.
+* I saw a couple of bootstrap templates in order to get an idea of how I should tackle my task on the project.
+
 # Week 5
 * I gave an idea on how the first page of the WebApp should look and the other pages. 
 * I attended this weeks meeting. 
