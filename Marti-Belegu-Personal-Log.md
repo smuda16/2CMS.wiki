@@ -1,5 +1,9 @@
+# Week 7
+* I learned about use cases and scenarios and how I will implement them in the project. 
+
 # Week 6
-* We didn't arrange a team meeting.
+* Midterm week
+* We didn't arrange a team meeting. 
 * I saw a couple of bootstrap templates in order to get an idea of how I should tackle my task on the project.
 
 # Week 5
