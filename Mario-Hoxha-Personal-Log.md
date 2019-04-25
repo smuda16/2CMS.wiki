@@ -1,3 +1,10 @@
+# Week 7
+* We have done researches and have learned a lot about diagrams
+* We also discussed how we can implement these different types of diagrams in our project.
+
+# Week 6
+* Midterm exam week.
+
 # Week 5
 * I attended the meeting this week.
 * We all discussed on the design of the web app.
