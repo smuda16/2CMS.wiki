@@ -31,3 +31,5 @@
 * I agreed to chose Sajdi Muda as our team leader
 * I followed the other members of my project  
 * I did a quick research related to our tasks.
+
+# Week 1
