@@ -1,3 +1,16 @@
+# Week 7
+  1. Discussed more on user scenarios and use cases to extend our Requirements specification document.
+  2. Discussed how different types of diagrams will be implemented on our project.
+  3. Discussed how login page will look like.
+  4. I continued to watch tutorials in Symfony and Laravel.
+
+
+
+#  Week 6
+   Midterm Week
+
+
+
 # Week 5
 
 1. As a team, discussed on the design of the web app.
