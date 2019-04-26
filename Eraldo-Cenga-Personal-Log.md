@@ -1,3 +1,8 @@
+# 24.04.2019
+
+I learned about different types of diagrams that we are going to implement in our project.
+Also i made some practical examples reagarding our users.
+
 # 17.04.2019
 
 Midterm Week
