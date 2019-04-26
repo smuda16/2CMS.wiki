@@ -1,4 +1,8 @@
-# 10.03.2019
+# 17.04.2019
+
+Midterm Week
+
+# 10.04.2019
 
 -I have been present in the meeting.
 
@@ -9,7 +13,7 @@
 -Also i respected the decesion of other team members , to add another user , that will be operetion menager .
 
 
-# 04.03.2019
+# 04.04.2019
 
 -In both meetings that we organized this week , i was present and we talked about the documentation .
 
