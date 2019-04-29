@@ -3,7 +3,6 @@
   2. Discussed how different types of diagrams will be implemented on our project.
   3. Discussed how login page will look like.
   4. I continued to watch tutorials in Symfony and Laravel.
-  5. I directed the meeting.
 
 
 
