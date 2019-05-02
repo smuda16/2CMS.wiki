@@ -1,3 +1,17 @@
+# Week 8
+1. Discussed with my team mates about further details of diagrams.
+2. Got assigned by the team leader to work on them.
+3. I continued the work regarding to the front page design.
+
+
+# Week 7
+1. I got a better understanding of use cases and user scenarios.
+2. Discussed with my team mates about diagrams and their implementation.
+3. Decided about the login page and the design of it.
+
+# Week 6
+ Midterm week
+
 # Week 5
 1. Together with the other members we discussed about the design of the web.
 2. Unanimously decided to add another user to the program, the Operations Manager.
