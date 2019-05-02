@@ -1,3 +1,7 @@
+# Week 8
+* I was assigned work for diagrams in the meeting we held. 
+* I decided to use Lucidchart as a means for creating those diagrams and created an account for that purpose. 
+
 # Week 7
 * I learned about use cases and scenarios and how I will implement them in the project. 
 
