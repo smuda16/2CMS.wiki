@@ -1,8 +1,16 @@
+# Week 8
+1. This week I created the front of some pages, using HTML, CSS, JavaScript and Bootstrap.
+2. I started to write the parts that have to be completed for the Requirements Specification document.
+3. We further discussed as a group for the diagrams, where the work was divided among us.
+4. We are working on them and then everything will be revised by each of us.
+
+
+
 # Week 7
-  1. Discussed more on user scenarios and use cases to extend our Requirements specification document.
-  2. Discussed how different types of diagrams will be implemented on our project.
-  3. Discussed how login page will look like.
-  4. I continued to watch tutorials in Symfony and Laravel.
+1. Discussed more on user scenarios and use cases to extend our Requirements specification document.
+2. Discussed how different types of diagrams will be implemented on our project.
+3. Discussed how login page will look like.
+4. I continued to watch tutorials in Symfony and Laravel.
 
 
 
