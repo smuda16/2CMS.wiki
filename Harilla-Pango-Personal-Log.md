@@ -2,6 +2,7 @@
 * I attended the weekly meeting of our group. 
 * I watched some tutorial on YouTube and got a few ideas about some new functions that would be a nice addition to the web app. 
 * After consulting with the team leader, we both agreed on what the Operations Manager's functions will be and how they should be implemented. 
+* After that, we proceeded on editing and removing some of the first/prototype functions of the app. 
 # Week 7
 * Discussed several ideas with the group members about the interface of the web app. 
 * Discussed how different types of diagrams will be implemented on our project.
