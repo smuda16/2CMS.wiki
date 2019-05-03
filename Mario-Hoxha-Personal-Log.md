@@ -1,3 +1,9 @@
+# Week 8
+* I attended the weekly meeting.
+* This week i helped the team leader with the front of some pages which were created using HTML.
+* We discussed as a group for the diagrams and devided the work among all members.
+* We are working on them.
+
 # Week 7
 * We have done researches and have learned a lot about diagrams
 * We also discussed how we can implement these different types of diagrams in our project.
