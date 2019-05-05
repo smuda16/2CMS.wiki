@@ -1,6 +1,5 @@
 # Week 8
 * I attended the weekly meeting.
-* This week i helped the team leader with the front of some pages which were created using HTML.
 * We discussed as a group for the diagrams and devided the work among all members.
 * We are working on them and then everything will be revised by each of us.
 
