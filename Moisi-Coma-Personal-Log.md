@@ -1,3 +1,11 @@
+week 7
+
+ 1.  
+
+week 6
+
+    Midterm week
+
 week 5
  
  1. I pointed out concrete ideas and example templates (made with Bootstrap) that will serve as design guides for 
