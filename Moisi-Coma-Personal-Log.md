@@ -1,6 +1,12 @@
+week 8
+
+ 1.   Started work on my assigned task (the sketching of activity diagrams) 
+
 week 7
 
- 1.  
+ 1.  Gave suggestions regarding the look and specifications of the login page.
+
+ 2.  Discussed the different user scenarios with the team. 
 
 week 6
 
