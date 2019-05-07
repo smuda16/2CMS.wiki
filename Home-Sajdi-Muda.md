@@ -1,3 +1,10 @@
+# Week 9
+1. This week, I wrote the extended functional requirements, user scenarios and I completed Use cases, together with the their diagrams for the second draft of Requirements Specification document.
+2. I continued with front end coding of some pages as well.
+3. We arranged two meetings, where in the first one we discussed further on diagrams and especially on the database and in the second one we worked all together with the diagrams.
+
+
+
 # Week 8
 1. This week I created the front of some pages, using HTML, CSS, JavaScript and Bootstrap.
 2. I started to write the parts that have to be completed for the Requirements Specification document.
