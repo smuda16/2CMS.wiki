@@ -1,3 +1,10 @@
+# Week 9
+* I attended the 2 meeting we had this week.
+* In the first one we discussed further on diagrams and especially on the database 
+* In the second one and we worked all together with the diagrams.
+* I was assigned to work on a handful of activity diagrams.
+* Will continue working on a few sequence diagrams.
+
 # Week 8
 * I attended the weekly meeting.
 * We discussed as a group for the diagrams and devided the work among all members.
