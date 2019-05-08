@@ -1,3 +1,11 @@
+#Week 9
+* I attended two meetings we had this week.
+* In one of them I acted as the recorder and made a meeting report.
+* I gave suggestions about some scenarios.
+* I got assigned to work on the ERD diagrams.
+* I also created some Activity Diagrams for some of the use cases.
+* I learned how to use Draw.io
+
 # Week 8
 * I was assigned work for diagrams in the meeting we held. 
 * I decided to use Lucidchart as a means for creating those diagrams and created an account for that purpose. 
