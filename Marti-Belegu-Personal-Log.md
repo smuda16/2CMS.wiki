@@ -1,4 +1,4 @@
-#Week 9
+# Week 9
 * I attended two meetings we had this week.
 * In one of them I acted as the recorder and made a meeting report.
 * I gave suggestions about some scenarios.
