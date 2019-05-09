@@ -1,3 +1,7 @@
+# Week 9
+* I attended the weekly meeting of our group. 
+* I worked on the Activity Diagrams using some help from my team members.
+* I proceeded with a few more diagrams after watching some tutorials on YouTube.
 # Week 8
 * I attended the weekly meeting of our group. 
 * I watched some tutorials on YouTube and got a few ideas about some new functions that would be a nice addition to the web app. 
