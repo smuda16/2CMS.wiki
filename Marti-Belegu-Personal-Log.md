@@ -1,3 +1,8 @@
+# Week 10
+* I worked on the sequence diagrams and drew them on draw.io
+* I sent the diagrams to the team leader.
+* I brainstormed ideas on how to show the information of the supervisor inside the system. 
+
 # Week 9
 * I attended two meetings we had this week.
 * In one of them I acted as the recorder and made a meeting report.
