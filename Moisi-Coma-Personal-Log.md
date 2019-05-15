@@ -1,3 +1,9 @@
+# **week 10**
+
+ 1. I worked on the collaboration diagrams together with the team leader and sketched them using draw.io.
+ 2. After finishing the collaboration diagrams, I helped with the sketching of some dfd diagrams in draw.io.
+ 3. During this time I contributed in group discussions and increased my proficiency in draw.io
+
 # **week 9**
 
  1. Contributed to the sketching of the UML diagrams needed for the second draft.
