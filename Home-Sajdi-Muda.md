@@ -1,3 +1,17 @@
+# Week 10
+1. This week, our focus was on the software design; diagrams of the system and on the second draft of the documentation.
+2. We completed all the diagrams and the extended version of requirements specification.
+3. We worked on all possible user scenarios and consequently on the respective use cases.
+4. I updated functional requirements and non functional requirements.
+5. We all worked on activity diagrams.
+6. I worked on use cases diagrams, swimlanes, ER diagram, object diagram, collaboration diagram, database schema.
+7. Eraldo worked on state diagrams, class diagram, where I also helped, and on deployment diagram.
+8. Xhefri and Moisi worked on DFD, I helped also.
+9. Marti worked on sequence diagrams.
+10. Harilla worked on component diagram.
+
+
+
 # Week 9
 1. This week, I wrote the extended functional requirements, user scenarios and I completed Use cases, together with their diagrams for the second draft of Requirements Specification document.
 2. I continued with front end coding of some pages as well.
