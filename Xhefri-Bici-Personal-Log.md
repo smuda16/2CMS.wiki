@@ -1,3 +1,16 @@
+# Week 10
+1. I continued to work with the work assigned by the team leader.
+2. I worked with activity diagrams and with DFD.
+3. I drew DFD using Draw.io.
+4. I discussed with the team leader about user scenarios.
+
+# Week 9
+1. I attended both meetings organized.
+2. I assisted my team mates with ideas about scenarios.
+3. In the second meeting I got assigned by the team leader to work with activity diagrams.
+4. I also learned how to use Draw.io.
+
+
 # Week 8
 1. Discussed with my team mates about further details of diagrams.
 2. Got assigned by the team leader to work on them.
