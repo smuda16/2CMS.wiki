@@ -1,8 +1,8 @@
 # Week 10
 
-I worked on state diagrams with the help of team leader.
+I worked on state diagrams and class diagram with the help of team leader.
 
-Also i made class diagram and deployment diagram .
+Also i made deployment diagram .
 
 I draw them in draw.io program .
 
