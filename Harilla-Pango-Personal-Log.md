@@ -1,3 +1,7 @@
+# Week 10
+* After contributing with the Activity Diagrams, I proceeded on working with some Component Diagrams. 
+* I finished the assigned task by the team leader, which was the completion of the Component Diagrams of the web app. 
+* I drew the Diagrams on draw.io and then submitted them. 
 # Week 9
 * I attended the weekly meeting of our group. 
 * I worked on the Activity Diagrams using some help from my team members.
