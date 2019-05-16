@@ -1,3 +1,8 @@
+# Week 10
+* I continued my work on some sequence diagrams.
+* I also worked on a few remaining activity diagrams.
+* I drew sequence diagrams using Draw.io.
+
 # Week 9
 * I attended the 2 meeting we had this week.
 * In the first one we discussed further on diagrams and especially on the database 
