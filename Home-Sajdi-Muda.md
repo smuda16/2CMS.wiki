@@ -7,6 +7,7 @@
 6. I worked on use cases diagrams, swimlanes, ER diagram, object diagram, collaboration diagram, database schema.
 7. Eraldo worked on state diagrams, class diagram, where I also helped, and on deployment diagram.
 8. Xhefri and Moisi worked on DFD, I helped also.
+9. Moisi worked a little bit also on collaboration diagram, with my help.
 9. Marti worked on sequence diagrams.
 10. Harilla worked on component diagram.
 
