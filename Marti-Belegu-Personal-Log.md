@@ -1,3 +1,8 @@
+# Week 12
+* Worked on front end design for the system.
+
+# Week 11
+
 # Week 10
 * I worked on the sequence diagrams and drew them on draw.io
 * I sent the diagrams to the team leader.
