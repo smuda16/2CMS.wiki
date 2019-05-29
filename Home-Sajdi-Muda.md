@@ -1,3 +1,11 @@
+# Week 11
+1. This week, we worked on code implementation.
+2. I did the necessary classes, CRUD of the entities.
+3. I completed the validations.
+4. Some of the supervisor's functionalities were completed.
+
+
+
 # Week 10
 1. This week, our focus was on the software design; diagrams of the system and on the second draft of the documentation.
 2. We completed all the diagrams and the extended version of requirements specification.
