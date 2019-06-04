@@ -1,3 +1,7 @@
+# Week 11
+* This week I worked on the Documentation Requirements, more specifically on the External Requirements.
+* After talking to the team leader, I had to update some of the Use Case Diagrams and list them on the Documentation Draft File.
+* I edited the Diagrams using draw.io and exported the respective XML and PNG files.
 # Week 10
 * After contributing with the Activity Diagrams, I proceeded on working with some Component Diagrams. 
 * I finished the assigned task by the team leader, which was the completion of the Component Diagrams of the web app. 
